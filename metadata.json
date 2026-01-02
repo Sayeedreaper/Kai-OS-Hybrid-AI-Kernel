@@ -1,0 +1,8 @@
+{
+  "name": "Kai OS: Hybrid AI Kernel",
+  "description": "A standalone artificial operating system hub integrating Windows 11, Azure, Linux, and Android via an AI-driven multimodal kernel.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
